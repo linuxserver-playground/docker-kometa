@@ -174,7 +174,7 @@ setuptools                 84.2.1            python
 shadow                     4.20.4-r0         apk                              
 skalibs-libs               2.15.0.0-r0       apk                              
 smmap                      5.0.3             python                           
-soupsieve                  4.1               python                           
+soupsieve                  4.1.1             python                           
 sqlite-libs                3.53.4-r0         apk                              
 ssl_client                 1.37.0-r31        apk                              
 tenacity                   9.2.1             python                           
